@@ -1,0 +1,28 @@
+{
+  "p1": "winner_name",
+  "p2": "loser_name",
+  "p1_rank": "winner_rank",
+  "p2_rank": "loser_rank",
+  "surface": "surface",
+  "date": "tourney_date",
+  "best_of": "best_of",
+  "round": "round",
+  "p1_hand": null,
+  "p2_hand": null,
+  "stats": {
+    "p1_first_serve_pct": "w_1stIn",
+    "p2_first_serve_pct": "l_1stIn",
+    "p1_aces": "w_ace",
+    "p2_aces": "l_ace",
+    "p1_double_faults": "w_df",
+    "p2_double_faults": "l_df",
+    "p1_winners": null,
+    "p2_winners": null,
+    "p1_ue": null,
+    "p2_ue": null,
+    "p1_bp_won": "w_bp",
+    "p1_bp_total": "w_bpt",
+    "p2_bp_won": "l_bp",
+    "p2_bp_total": "l_bpt"
+  }
+}
